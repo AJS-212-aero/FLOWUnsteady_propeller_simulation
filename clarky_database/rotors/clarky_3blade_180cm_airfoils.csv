@@ -1,0 +1,13 @@
+pos,Contour file,Aero file
+0,root_ellipse_tc30.csv,xf-clarky-il-500000.csv
+0.05,clarky_transition_s05_tc240.csv,xf-clarky-il-500000.csv
+0.1,clarky_transition_s10_tc190.csv,xf-clarky-il-500000.csv
+0.15,clarky_transition_s15_tc160.csv,xf-clarky-il-500000.csv
+0.2,clarky_transition_s20_tc145.csv,xf-clarky-il-500000.csv
+0.25,clarky_transition_s25_tc138.csv,xf-clarky-il-500000.csv
+0.3,clarky_tc134.csv,xf-clarky-il-500000.csv
+0.4,clarky_tc130.csv,xf-clarky-il-500000.csv
+0.55,clarky_tc117.csv,xf-clarky-il-500000.csv
+0.7,clarky_tc105.csv,xf-clarky-il-500000.csv
+0.85,clarky_tc092.csv,xf-clarky-il-500000.csv
+1,clarky_tc080.csv,xf-clarky-il-500000.csv

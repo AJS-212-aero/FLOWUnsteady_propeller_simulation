@@ -1,0 +1,297 @@
+
+════════════════════════════════════════════════════════════════════════════════
+  ATMOSPHERIC PARAMETERS
+────────────────────────────────────────────────────────────────────────────────
+  Pressure altitude:               6000 ft
+  Temperature:                     276.26 K
+
+  Pressure:                        81197.32 Pa
+  Air density:                     1.023900 kg/m³
+
+  Speed of sound:                  333.2009 m/s
+
+  Dynamic viscosity:               1.731445e-05 Pa·s
+
+════════════════════════════════════════════════════════════════════════════════
+  SIMULATION PARAMETERS
+────────────────────────────────────────────────────────────────────────────────
+  RPM:                             2200
+
+  IAS:                             117.94 kt
+  TAS:                             129.00 kt
+
+  Alpha T:                         0.0°
+  Beta T:                          -0.0°
+
+  V∞:                              [66.363, -0.000, 0.000] m/s
+
+  Advance ratio:                   1.005505
+
+  Tip Mach:                        0.6223
+  Tip Re:                          2.2071e+07
+
+════════════════════════════════════════════════════════════════════════════════
+  PITCH CALCULATION (power matching)
+────────────────────────────────────────────────────────────────────────────────
+  Maximum shaft power:             117.0 hp
+  Calculated pitch:                27.0° at 0.75R
+
+Generating geometry...
+	Generating geometry...
+	Generating airfoil data...
+		Running XFOIL on airfoil 1 out of 12... done.
+		Running XFOIL on airfoil 2 out of 12... done.
+		Running XFOIL on airfoil 3 out of 12... done.
+		Running XFOIL on airfoil 4 out of 12... done.
+		Running XFOIL on airfoil 5 out of 12... done.
+		Running XFOIL on airfoil 6 out of 12... done.
+		Running XFOIL on airfoil 7 out of 12... done.
+		Running XFOIL on airfoil 8 out of 12... done.
+		Running XFOIL on airfoil 9 out of 12... done.
+		Running XFOIL on airfoil 10 out of 12... done.
+		Running XFOIL on airfoil 11 out of 12... done.
+		Running XFOIL on airfoil 12 out of 12... done.
+	Generating FLOWVLM Rotor...
+Generating vehicle...
+Running simulation...
+-------------------------------------------------------------------------
+
+	SOLVER SETTINGS
+		  maxparticles----> 654481
+		   formulation----> formulation_rVPM
+		       viscous----> (Symbol("*userfunction"), "FLOWVPM.Inviscid{Float64}(0.0)")
+		        kernel----> gaussianerf
+		            UJ----> UJ_fmm
+		          Uinf----> (Symbol("*userfunction"), "#147")
+		           SFS----> SFS_none
+		   integration----> rungekutta3
+		    transposed----> true
+		    relaxation----> pedrizzetti
+		           fmm----> FLOWVPM.FMM(4, 50, 0.4, 0.5)
+
+	SIMULATION SETTINGS
+		dt:			0.0002525252525252526
+		Runtime function:	Yes
+		Static particles:	Yes
+		nsteps_save:		1
+
+-------------------------------------------------------------------------
+*************************************************************************
+START cruise_regime_final_01/cruise_regime_final_01_pfield
+	2026-08-08T08:51:19.435
+*************************************************************************
+	Time step 0 out of 1080	Particles: 0
+	Time step 10 out of 1080	Particles: 3974
+	Time step 20 out of 1080	Particles: 7417
+	Time step 30 out of 1080	Particles: 10591
+	Time step 40 out of 1080	Particles: 13680
+	Time step 50 out of 1080	Particles: 16768
+	Time step 60 out of 1080	Particles: 19879
+	Time step 70 out of 1080	Particles: 22977
+	Time step 80 out of 1080	Particles: 26053
+	Time step 90 out of 1080	Particles: 29129
+	Time step 100 out of 1080	Particles: 32207
+	Time step 110 out of 1080	Particles: 35283
+	Time step 120 out of 1080	Particles: 38368
+	Time step 130 out of 1080	Particles: 41452
+	Time step 140 out of 1080	Particles: 44523
+	Time step 150 out of 1080	Particles: 47595
+	Time step 160 out of 1080	Particles: 50673
+	Time step 170 out of 1080	Particles: 53753
+	Time step 180 out of 1080	Particles: 56834
+	Time step 190 out of 1080	Particles: 59912
+	Time step 200 out of 1080	Particles: 62999
+	Time step 210 out of 1080	Particles: 66079
+	Time step 220 out of 1080	Particles: 69158
+	Time step 230 out of 1080	Particles: 72235
+	Time step 240 out of 1080	Particles: 75306
+	Time step 250 out of 1080	Particles: 78390
+	Time step 260 out of 1080	Particles: 81473
+	Time step 270 out of 1080	Particles: 84562
+	Time step 280 out of 1080	Particles: 87637
+	Time step 290 out of 1080	Particles: 90710
+	Time step 300 out of 1080	Particles: 93790
+	Time step 310 out of 1080	Particles: 96871
+	Time step 320 out of 1080	Particles: 99939
+	Time step 330 out of 1080	Particles: 103013
+	Time step 340 out of 1080	Particles: 106089
+	Time step 350 out of 1080	Particles: 109169
+	Time step 360 out of 1080	Particles: 112249
+	Time step 370 out of 1080	Particles: 115332
+	Time step 380 out of 1080	Particles: 118423
+	Time step 390 out of 1080	Particles: 121499
+	Time step 400 out of 1080	Particles: 124578
+	Time step 410 out of 1080	Particles: 127657
+	Time step 420 out of 1080	Particles: 130750
+	Time step 430 out of 1080	Particles: 133831
+	Time step 440 out of 1080	Particles: 136908
+	Time step 450 out of 1080	Particles: 139981
+	Time step 460 out of 1080	Particles: 143057
+	Time step 470 out of 1080	Particles: 146129
+	Time step 480 out of 1080	Particles: 149203
+	Time step 490 out of 1080	Particles: 152280
+	Time step 500 out of 1080	Particles: 155371
+	Time step 510 out of 1080	Particles: 158454
+	Time step 520 out of 1080	Particles: 161530
+	Time step 530 out of 1080	Particles: 164630
+	Time step 540 out of 1080	Particles: 167727
+	Time step 550 out of 1080	Particles: 170806
+	Time step 560 out of 1080	Particles: 173888
+	Time step 570 out of 1080	Particles: 176976
+	Time step 580 out of 1080	Particles: 180061
+	Time step 590 out of 1080	Particles: 183137
+	Time step 600 out of 1080	Particles: 186211
+	Time step 610 out of 1080	Particles: 189285
+	Time step 620 out of 1080	Particles: 192367
+	Time step 630 out of 1080	Particles: 195440
+	Time step 640 out of 1080	Particles: 198525
+	Time step 650 out of 1080	Particles: 201595
+	Time step 660 out of 1080	Particles: 204669
+	Time step 670 out of 1080	Particles: 207749
+	Time step 680 out of 1080	Particles: 210827
+	Time step 690 out of 1080	Particles: 213901
+	Time step 700 out of 1080	Particles: 216970
+	Time step 710 out of 1080	Particles: 220043
+	Time step 720 out of 1080	Particles: 223121
+	Time step 730 out of 1080	Particles: 226198
+	Time step 740 out of 1080	Particles: 229278
+	Time step 750 out of 1080	Particles: 232356
+	Time step 760 out of 1080	Particles: 235435
+	Time step 770 out of 1080	Particles: 238514
+	Time step 780 out of 1080	Particles: 241595
+	Time step 790 out of 1080	Particles: 244673
+	Time step 800 out of 1080	Particles: 247749
+	Time step 810 out of 1080	Particles: 250830
+	Time step 820 out of 1080	Particles: 253918
+	Time step 830 out of 1080	Particles: 256996
+	Time step 840 out of 1080	Particles: 260076
+	Time step 850 out of 1080	Particles: 263166
+	Time step 860 out of 1080	Particles: 266238
+	Time step 870 out of 1080	Particles: 269314
+	Time step 880 out of 1080	Particles: 272396
+	Time step 890 out of 1080	Particles: 275474
+	Time step 900 out of 1080	Particles: 278547
+	Time step 910 out of 1080	Particles: 281621
+	Time step 920 out of 1080	Particles: 284701
+	Time step 930 out of 1080	Particles: 287780
+	Time step 940 out of 1080	Particles: 290853
+	Time step 950 out of 1080	Particles: 293925
+	Time step 960 out of 1080	Particles: 297007
+	Time step 970 out of 1080	Particles: 300087
+	Time step 980 out of 1080	Particles: 303168
+	Time step 990 out of 1080	Particles: 306240
+	Time step 1000 out of 1080	Particles: 309328
+	Time step 1010 out of 1080	Particles: 312416
+	Time step 1020 out of 1080	Particles: 315494
+	Time step 1030 out of 1080	Particles: 318587
+	Time step 1040 out of 1080	Particles: 321680
+	Time step 1050 out of 1080	Particles: 324766
+	Time step 1060 out of 1080	Particles: 327848
+	Time step 1070 out of 1080	Particles: 330934
+	Time step 1080 out of 1080	Particles: 334031
+*************************************************************************
+END cruise_regime_final_01/cruise_regime_final_01_pfield
+	2026-08-08T16:11:11.020
+*************************************************************************
+ELAPSED TIME: 7 hours 19 minutes 51 seconds
+
+════════════════════════════════════════════════════════════════════════════════
+  BLADE SECTION RESULTS (last revolution, all blades average)
+────────────────────────────────────────────────────────────────────────────────
+  Element       r/R       Np (N/m)       Tp (N/m)     Gamma (m²/s)
+────────────────────────────────────────────────────────────────────────────────
+        1    0.2091         -33.42         -38.79          -0.6215
+        2    0.2381         -26.70         -24.80          -0.4202
+        3    0.2666          14.87          28.55           0.3545
+        4    0.2945          46.51          60.96           0.8237
+        5    0.3220          75.86          85.36           1.1784
+        6    0.3488         115.25         116.54           1.6236
+        7    0.3752         168.98         155.60           2.1864
+        8    0.4010         246.20         212.26           2.9758
+        9    0.4262         303.41         248.05           3.4550
+       10    0.4509         349.54         270.51           3.7578
+       11    0.4751         396.95         292.33           4.0475
+       12    0.4988         445.36         313.08           4.3223
+       13    0.5219         477.82         322.46           4.4317
+       14    0.5444         523.13         339.64           4.6494
+       15    0.5665         569.00         355.63           4.8563
+       16    0.5880         616.75         369.39           5.0583
+       17    0.6089         663.81         384.86           5.2548
+       18    0.6293         721.00         405.86           5.5215
+       19    0.6492         764.50         417.60           5.6715
+       20    0.6685         793.39         422.06           5.7142
+       21    0.6873         840.65         434.59           5.8832
+       22    0.7056         880.08         444.98           6.0001
+       23    0.7233         915.56         451.15           6.0836
+       24    0.7405         944.70         455.33           6.1291
+       25    0.7572         970.65         455.94           6.1515
+       26    0.7733         981.36         453.74           6.0920
+       27    0.7889         986.25         445.00           5.9939
+       28    0.8039         994.80         442.82           5.9351
+       29    0.8184        1007.67         440.70           5.9029
+       30    0.8323         998.06         429.94           5.7477
+       31    0.8458        1003.42         424.58           5.6830
+       32    0.8586        1006.02         417.82           5.6073
+       33    0.8710         989.88         405.14           5.4371
+       34    0.8828         950.90         382.54           5.1489
+       35    0.8941         932.01         369.70           4.9807
+       36    0.9048         914.46         359.11           4.8289
+       37    0.9150         886.70         342.70           4.6262
+       38    0.9246         859.23         324.07           4.4274
+       39    0.9338         818.02         306.58           4.1749
+       40    0.9423         769.63         286.20           3.8920
+       41    0.9504         733.04         271.29           3.6764
+       42    0.9579         691.05         252.44           3.4359
+       43    0.9648         641.67         232.32           3.1662
+       44    0.9713         595.48         214.80           2.9193
+       45    0.9772         539.77         193.79           2.6301
+       46    0.9825         471.32         169.42           2.2853
+       47    0.9873         405.92         146.77           1.9606
+       48    0.9916         333.15         121.64           1.6043
+       49    0.9953         249.02          93.82           1.1990
+       50    0.9985         138.67          57.54           0.6730
+
+════════════════════════════════════════════════════════════════════════════════
+  PERFORMANCE RESULTS (last revolution average)
+────────────────────────────────────────────────────────────────────────────────
+  Pitch at 0.75R:                  27.0°
+
+  Thrust coefficient CT:           0.081930
+  Torque coefficient CQ:           0.014550
+  Power coefficient CP:            0.091423
+
+  Thrust:                          1183.95 N
+  Torque:                          378.47 N·m
+
+  Maximum shaft power:             87.247 kW  (117.0 hp)
+  Calculated shaft power:          87.194 kW  (116.9 hp)
+
+  Effective power:                 78.571 kW
+
+  Propulsive efficiency:           90.11 %
+
+  Shaft-power error:               -0.06 %
+  Power-limit status:              ACCEPTED - within permitted power range
+
+════════════════════════════════════════════════════════════════════════════════
+  RUNTIME SUMMARY
+────────────────────────────────────────────────────────────────────────────────
+  Auxiliary pitch simulation:      0 h 18 min 22.2 s
+  Main rotor generation:           0 h 02 min 16.6 s
+  Total script runtime:            7 h 40 min 11.4 s
+════════════════════════════════════════════════════════════════════════════════
+
+Calling ParaView...
+VisRTX 0.1.6, using devices:
+ 0: NVIDIA GeForce GTX 1650 Ti (Total: 4.3 GB, Available: 3.5 GB)
+               _
+   _       _ _(_)_     |  Documentation: https://docs.julialang.org
+  (_)     | (_) (_)    |
+   _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
+  | | | | | | |/ _` |  |
+  | | |_| | | | (_| |  |  Version 1.10.7 (2024-11-26)
+ _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org/ release
+|__/                   |
+
+[?2004h[0Kjulia> [7C[7Cexit()[0Kjulia> [7Cexit()[13C
+[?2004l
