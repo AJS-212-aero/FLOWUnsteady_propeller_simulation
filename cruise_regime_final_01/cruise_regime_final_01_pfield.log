@@ -1,0 +1,140 @@
+-------------------------------------------------------------------------
+
+	SOLVER SETTINGS
+		  maxparticles----> 654481
+		   formulation----> formulation_rVPM
+		       viscous----> (Symbol("*userfunction"), "FLOWVPM.Inviscid{Float64}(0.0)")
+		        kernel----> gaussianerf
+		            UJ----> UJ_fmm
+		          Uinf----> (Symbol("*userfunction"), "#147")
+		           SFS----> SFS_none
+		   integration----> rungekutta3
+		    transposed----> true
+		    relaxation----> pedrizzetti
+		           fmm----> FLOWVPM.FMM(4, 50, 0.4, 0.5)
+
+	SIMULATION SETTINGS
+		dt:			0.0002525252525252526
+		Runtime function:	Yes
+		Static particles:	Yes
+		nsteps_save:		1
+
+-------------------------------------------------------------------------
+*************************************************************************
+START cruise_regime_final_01/cruise_regime_final_01_pfield
+	2026-08-08T08:51:19.435
+*************************************************************************
+	Time step 0 out of 1080	Particles: 0
+	Time step 10 out of 1080	Particles: 3974
+	Time step 20 out of 1080	Particles: 7417
+	Time step 30 out of 1080	Particles: 10591
+	Time step 40 out of 1080	Particles: 13680
+	Time step 50 out of 1080	Particles: 16768
+	Time step 60 out of 1080	Particles: 19879
+	Time step 70 out of 1080	Particles: 22977
+	Time step 80 out of 1080	Particles: 26053
+	Time step 90 out of 1080	Particles: 29129
+	Time step 100 out of 1080	Particles: 32207
+	Time step 110 out of 1080	Particles: 35283
+	Time step 120 out of 1080	Particles: 38368
+	Time step 130 out of 1080	Particles: 41452
+	Time step 140 out of 1080	Particles: 44523
+	Time step 150 out of 1080	Particles: 47595
+	Time step 160 out of 1080	Particles: 50673
+	Time step 170 out of 1080	Particles: 53753
+	Time step 180 out of 1080	Particles: 56834
+	Time step 190 out of 1080	Particles: 59912
+	Time step 200 out of 1080	Particles: 62999
+	Time step 210 out of 1080	Particles: 66079
+	Time step 220 out of 1080	Particles: 69158
+	Time step 230 out of 1080	Particles: 72235
+	Time step 240 out of 1080	Particles: 75306
+	Time step 250 out of 1080	Particles: 78390
+	Time step 260 out of 1080	Particles: 81473
+	Time step 270 out of 1080	Particles: 84562
+	Time step 280 out of 1080	Particles: 87637
+	Time step 290 out of 1080	Particles: 90710
+	Time step 300 out of 1080	Particles: 93790
+	Time step 310 out of 1080	Particles: 96871
+	Time step 320 out of 1080	Particles: 99939
+	Time step 330 out of 1080	Particles: 103013
+	Time step 340 out of 1080	Particles: 106089
+	Time step 350 out of 1080	Particles: 109169
+	Time step 360 out of 1080	Particles: 112249
+	Time step 370 out of 1080	Particles: 115332
+	Time step 380 out of 1080	Particles: 118423
+	Time step 390 out of 1080	Particles: 121499
+	Time step 400 out of 1080	Particles: 124578
+	Time step 410 out of 1080	Particles: 127657
+	Time step 420 out of 1080	Particles: 130750
+	Time step 430 out of 1080	Particles: 133831
+	Time step 440 out of 1080	Particles: 136908
+	Time step 450 out of 1080	Particles: 139981
+	Time step 460 out of 1080	Particles: 143057
+	Time step 470 out of 1080	Particles: 146129
+	Time step 480 out of 1080	Particles: 149203
+	Time step 490 out of 1080	Particles: 152280
+	Time step 500 out of 1080	Particles: 155371
+	Time step 510 out of 1080	Particles: 158454
+	Time step 520 out of 1080	Particles: 161530
+	Time step 530 out of 1080	Particles: 164630
+	Time step 540 out of 1080	Particles: 167727
+	Time step 550 out of 1080	Particles: 170806
+	Time step 560 out of 1080	Particles: 173888
+	Time step 570 out of 1080	Particles: 176976
+	Time step 580 out of 1080	Particles: 180061
+	Time step 590 out of 1080	Particles: 183137
+	Time step 600 out of 1080	Particles: 186211
+	Time step 610 out of 1080	Particles: 189285
+	Time step 620 out of 1080	Particles: 192367
+	Time step 630 out of 1080	Particles: 195440
+	Time step 640 out of 1080	Particles: 198525
+	Time step 650 out of 1080	Particles: 201595
+	Time step 660 out of 1080	Particles: 204669
+	Time step 670 out of 1080	Particles: 207749
+	Time step 680 out of 1080	Particles: 210827
+	Time step 690 out of 1080	Particles: 213901
+	Time step 700 out of 1080	Particles: 216970
+	Time step 710 out of 1080	Particles: 220043
+	Time step 720 out of 1080	Particles: 223121
+	Time step 730 out of 1080	Particles: 226198
+	Time step 740 out of 1080	Particles: 229278
+	Time step 750 out of 1080	Particles: 232356
+	Time step 760 out of 1080	Particles: 235435
+	Time step 770 out of 1080	Particles: 238514
+	Time step 780 out of 1080	Particles: 241595
+	Time step 790 out of 1080	Particles: 244673
+	Time step 800 out of 1080	Particles: 247749
+	Time step 810 out of 1080	Particles: 250830
+	Time step 820 out of 1080	Particles: 253918
+	Time step 830 out of 1080	Particles: 256996
+	Time step 840 out of 1080	Particles: 260076
+	Time step 850 out of 1080	Particles: 263166
+	Time step 860 out of 1080	Particles: 266238
+	Time step 870 out of 1080	Particles: 269314
+	Time step 880 out of 1080	Particles: 272396
+	Time step 890 out of 1080	Particles: 275474
+	Time step 900 out of 1080	Particles: 278547
+	Time step 910 out of 1080	Particles: 281621
+	Time step 920 out of 1080	Particles: 284701
+	Time step 930 out of 1080	Particles: 287780
+	Time step 940 out of 1080	Particles: 290853
+	Time step 950 out of 1080	Particles: 293925
+	Time step 960 out of 1080	Particles: 297007
+	Time step 970 out of 1080	Particles: 300087
+	Time step 980 out of 1080	Particles: 303168
+	Time step 990 out of 1080	Particles: 306240
+	Time step 1000 out of 1080	Particles: 309328
+	Time step 1010 out of 1080	Particles: 312416
+	Time step 1020 out of 1080	Particles: 315494
+	Time step 1030 out of 1080	Particles: 318587
+	Time step 1040 out of 1080	Particles: 321680
+	Time step 1050 out of 1080	Particles: 324766
+	Time step 1060 out of 1080	Particles: 327848
+	Time step 1070 out of 1080	Particles: 330934
+	Time step 1080 out of 1080	Particles: 334031
+*************************************************************************
+END cruise_regime_final_01/cruise_regime_final_01_pfield
+	2026-08-08T16:11:11.020
+*************************************************************************
+ELAPSED TIME: 7 hours 19 minutes 51 seconds

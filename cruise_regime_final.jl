@@ -14,9 +14,10 @@
     cruise regime, simulating a SEP aeroplane in cruise conditions with 65% of rated T/O
     power at 6000 ft.
 
-    Representative propeller simulation is based on Diamond Aircraft DA40 with Lycoming
-    IO-360 engine paired with MT-Propeller MTV-12 propeller. Data is not necessary exact
-    and this simulation is not experimentally confirmed nor is required to be so.
+    Representative propeller simulation is based on Diamond Aircraft DA40-180 with
+    Lycoming IO-360-A1M engine paired with MT-Propeller MTV-12 propeller. Data is not
+    necessary exact and this simulation is not experimentally confirmed nor is required
+    to be so.
 
 # AUTHORSHIP
     * Author                : Alen Jakupek Strbad
