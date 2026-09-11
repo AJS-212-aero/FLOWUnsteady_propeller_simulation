@@ -1,6 +1,6 @@
 #=########################################################################################
 # DESCRIPTION
-    Simulation of a Clark-Y 3 bladed 180 cm propeller.
+    Simulation of a Clark Y 3 bladed 180 cm propeller.
     - climb regime (climb_regime_final.jl)
 
     This script is based on "Simulation of an APC Thin-Electric 10x7 propeller
