@@ -1,0 +1,8 @@
+property,file,description
+chorddist,clarky_3blade_180cm_chorddist.csv,Chord length distribution trough blade
+pitchdist,clarky_3blade_180cm_pitchdist.csv,Pitch distribution (blade twist) - pitch at 0.75R = 0 deg
+sweepdist,clarky_3blade_180cm_sweepdist.csv,LE sweep distribution
+heightdist,clarky_3blade_180cm_heightdist.csv,LE height distribution
+airfoil_files,clarky_3blade_180cm_airfoils.csv,Spanwise airfoil sections - 12 airfoils
+spl_k,3,Spline interpolation order - Cubic
+spl_s,0.0,Spline smoothing - Exact interpolation
